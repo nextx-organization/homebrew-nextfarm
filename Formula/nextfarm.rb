@@ -10,23 +10,23 @@ class Nextfarm < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.3.4/nextfarm-darwin-arm64.tar.gz"
-      sha256 "e900c05051fb90af2310fba6cefec2136b465d180234407e75bccfc79a8c1d76"
+      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.4.0/nextfarm-darwin-arm64.tar.gz"
+      sha256 "a86d8d593b9c0d96d4af2f9bb966546e7cb6434f5a24813bbe05e110e6df3a98"
     end
     on_intel do
-      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.3.4/nextfarm-darwin-x64.tar.gz"
-      sha256 "e4d0acca910851db2eea134eada61538f1d105aafc772a1462676048fce2a67e"
+      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.4.0/nextfarm-darwin-x64.tar.gz"
+      sha256 "bfb906f03c047ada72f304d2d2e41c6106fc3faaeac9df78a86cc1205d63320f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.3.4/nextfarm-linux-arm64.tar.gz"
-      sha256 "9c20558c7cce6769d8f3eb4925c76645a239831dace80b03e7d7082b9fbc7f2e"
+      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.4.0/nextfarm-linux-arm64.tar.gz"
+      sha256 "07ef625e4d0e997a0cee9236189c926008f9e6158735c35294b3298246562836"
     end
     on_intel do
-      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.3.4/nextfarm-linux-x64.tar.gz"
-      sha256 "08d3e4ebbf53837acf0127563e6aa607c1f7f847b7b7f98cc939a203562c7ae7"
+      url "https://github.com/nextx-organization/nextfarm-cli/releases/download/v0.4.0/nextfarm-linux-x64.tar.gz"
+      sha256 "5720db51951e91ed0c7c908f47a46f15d7019e24aea6c2e15755de6abe526e7e"
     end
   end
 
